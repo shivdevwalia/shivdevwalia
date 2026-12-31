@@ -19,7 +19,7 @@
 
 ---
 
-I build full-stack applications and backend services. My AI work focuses on explicit approvals, durable state, and reliable retries.
+I like AI and building stuff
 
 ### Selected projects
 
